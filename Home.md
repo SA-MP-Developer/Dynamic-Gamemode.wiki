@@ -1,4 +1,1 @@
-Welcome to the Dynamic-Gamemode wiki!
-
-
-The wiki is currently under construction.
+Welcome to la darone à vic
