@@ -1,13 +1,16 @@
-# Callbacks & fonctions hookées
+# Callbacks & fonctions hookÃ©es
 
 Les hooks de callbacks et de fonctions doivent respecter la mise en forme suivante :
 
 
 ## Callbacks
-Pour faciliter le debugging du programme,  toute callback hookée avec **Y_Hooks** doit avoir une valeur de retour exprimée avec l'une des définitions suivantes:
+Pour faciliter le debugging du programme,  toute callback hookÃ©e avec **Y_Hooks** doit avoir une valeur de retour exprimÃ©e avec l'une des dÃ©finitions suivantes:
 > **Y_HOOKS_CONTINUE_RETURN_1**
+
 > **Y_HOOKS_CONTINUE_RETURN_0**
+
 > **Y_HOOKS_BREAK_RETURN_1**
+
 > **Y_HOOKS_BREAK_RETURN_0**
 
 Exemple:
@@ -22,7 +25,7 @@ hook OnGameModeInit()
 ```
 ## Fonctions
 
-Chaque fonction hookée doit respecter la méthode ALS.
+Chaque fonction hookÃ©e doit respecter la mÃ©thode ALS.
 
 ```cpp
 AC_SetPlayerInterior(playerid, interiorid)
